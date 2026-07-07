@@ -1,0 +1,14 @@
+[project]
+name = "fraud-detection"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.139.0",
+    "httpx>=0.28.1",
+    "joblib>=1.5.3",
+    "kafka-python>=3.0.7",
+    "matplotlib>=3.11.0",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.9.0",
+    "uvicorn[standard]>=0.50.2",
+]

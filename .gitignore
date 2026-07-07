@@ -1,0 +1,13 @@
+# Data — too large for git, download from kaggle.com/datasets/mlg-ulb/creditcardfraud
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Trained models
+models/*.joblib
+
+# macOS
+.DS_Store

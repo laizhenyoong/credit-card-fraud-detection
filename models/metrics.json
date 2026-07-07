@@ -1,0 +1,22 @@
+{
+  "trained_at": "2026-07-07T13:53:24+00:00",
+  "train_rows": 199368,
+  "test_rows": 85439,
+  "average_precision": 0.0783,
+  "alert_budget": 0.005,
+  "operating_point": {
+    "flagged": 427,
+    "tp": 52,
+    "fp": 375,
+    "fn": 56,
+    "precision": 0.1218,
+    "recall": 0.4815
+  },
+  "top_score_correlations": {
+    "V6": 0.322,
+    "V1": 0.297,
+    "V9": 0.213,
+    "V10": 0.203,
+    "log_amount": 0.202
+  }
+}
