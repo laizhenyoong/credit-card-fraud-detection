@@ -1,0 +1,20 @@
+# virtualenv
+.venv/
+
+# data
+data/
+
+# python
+__pycache__/
+*.pyc
+
+# env / secrets
+.env
+
+# model artifacts
+*.pkl
+*.joblib
+*.h5
+
+# editor/OS
+.DS_Store
